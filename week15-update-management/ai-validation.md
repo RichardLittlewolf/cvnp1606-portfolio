@@ -1,0 +1,2 @@
+# AI validation
+I asked ChatGPT for step-by-step Intune navigation, help with the mission and quiz, and drafting the portfolio files. I checked the pilot and production deferrals, deadlines, assignments, saved ring list and quality update reports in Intune. I accepted the suggestion to exclude the pilot group from production to prevent conflicting ring policies. I also used the actual one-device report rather than the example Sales fleet counts. A stale device report cannot establish a failed update or successful deployment. Review and revise these drafts before submission.
